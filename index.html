@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>СК Держава — Натяжные потолки и отделка в Волгодонске</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=Oswald:wght@500;700&family=PT+Sans:wght@400;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="topbar">
+    <div class="container bar-row">
+      <div>
+        <span class="mono">ВОЛГОДОНСК · ПРОСП. МИРА, 2А</span>
+        <a href="#top" class="brand">СК ДЕРЖАВА</a>
+      </div>
+      <nav class="nav" aria-label="Навигация">
+        <a href="#calc">Калькулятор замера</a>
+        <a href="#solutions">Виды потолков</a>
+        <a href="#visit">Контакты</a>
+      </nav>
+      <a href="tel:+79198999296" class="tel">+7 (919) 899-92-96</a>
+    </div>
+  </header>
+
+  <main id="top">
+    <section class="hero">
+      <div class="container hero-grid">
+        <div>
+          <span class="mono">ПОТОЛОЧНЫЕ СИСТЕМЫ · ВОЛГОДОНСК</span>
+          <h1>Натяжные потолки любой сложности с выездом на замер по Волгодонску</h1>
+          <p class="lead">
+            Устанавливаем матовые, сатиновые, глянцевые, парящие и многоуровневые потолки, а также выполняем отделочные работы. Работаем по адресу просп. Мира, 2А.
+          </p>
+          <div class="btns">
+            <a href="#calc" class="btn-copper">Рассчитать замер</a>
+            <a href="tel:+79198999296" class="btn-outline">Позвонить: +7 (919) 899-92-96</a>
+          </div>
+        </div>
+        <aside class="spec">
+          <div class="spec-row"><span>Адрес</span><strong>г. Волгодонск, просп. Мира, д. 2А (1 эт.)</strong></div>
+          <div class="spec-row"><span>Телефоны</span><strong>+7 (919) 899-92-96, +7 (918) 894-46-31</strong></div>
+          <div class="spec-row"><span>Яндекс Карты</span><strong>Рейтинг 4.6 / 5</strong></div>
+          <div class="spec-row"><span>Выезд</span><strong>Бесплатный замер по Волгодонску</strong></div>
+        </aside>
+      </div>
+    </section>
+
+    <section id="calc" class="section">
+      <div class="container calc-grid">
+        <div>
+          <span class="mono">ПОДБОР ПАРАМЕТРОВ</span>
+          <h2>Конструктор заявки на замер потолка</h2>
+          <p class="muted">Выберите тип полотна, площадь комнаты и освещение — параметры сразу подставятся в форму вызова замерщика.</p>
+
+          <label class="lbl">1. Тип полотна</label>
+          <div class="tex-group" role="group" aria-label="Тип полотна">
+            <button type="button" class="tex-btn active" data-tex="Матовый потолок">Матовый</button>
+            <button type="button" class="tex-btn" data-tex="Сатиновый потолок">Сатиновый</button>
+            <button type="button" class="tex-btn" data-tex="Глянцевый потолок">Глянцевый</button>
+            <button type="button" class="tex-btn" data-tex="Парящий потолок с подсветкой">Парящий</button>
+          </div>
+
+          <label class="lbl" for="c-area">2. Площадь помещения: <strong id="area-val">18</strong> м²</label>
+          <input id="c-area" type="range" min="6" max="60" value="18" class="slider">
+
+          <label class="lbl" for="c-lights">3. Точечные светильники: <strong id="lights-val">6</strong> шт.</label>
+          <input id="c-lights" type="range" min="0" max="16" value="6" class="slider">
+
+          <div class="extra-opts">
+            <label><input type="checkbox" id="opt-chandeliers"> Установка люстры</label>
+            <label><input type="checkbox" id="opt-cornice"> Ниша под скрытый карниз</label>
+          </div>
+        </div>
+
+        <aside class="calc-card">
+          <span class="mono">СВОДКА ДЛЯ ЗАМЕРЩИКА</span>
+          <h3>Предварительное ТЗ</h3>
+          <dl class="dl">
+            <div><dt>Полотно</dt><dd id="sum-tex">Матовый потолок</dd></div>
+            <div><dt>Площадь</dt><dd id="sum-area">18 м²</dd></div>
+            <div><dt>Свет</dt><dd id="sum-lights">6 светильников</dd></div>
+            <div><dt>Доп. узлы</dt><dd id="sum-extra">без доп. узлов</dd></div>
+          </dl>
+          <button type="button" id="apply-calc-btn" class="btn-copper full">Записаться на замер с этими данными</button>
+        </aside>
+      </div>
+    </section>
+
+    <section id="solutions" class="section section-dark">
+      <div class="container">
+        <span class="mono">НАШИ ВОЗМОЖНОСТИ</span>
+        <h2>Что устанавливаем и выполняем</h2>
+        <div class="sol-grid">
+          <div class="sol-item"><strong>01 / Классические потолки</strong><span>Матовые, сатиновые и глянцевые полотна для жилых комнат, кухонь и санузлов.</span></div>
+          <div class="sol-item"><strong>02 / Парящие и многоуровневые</strong><span>Конструкции со светодиодной подсветкой по периметру и зонированием света.</span></div>
+          <div class="sol-item"><strong>03 / Свет и скрытые карнизы</strong><span>Закладные под люстры, точечные светильники, трековые системы и ниши для штор.</span></div>
+          <div class="sol-item"><strong>04 / Отделочные работы</strong><span>Сопутствующие строительно-отделочные работы и подготовка помещений к монтажу.</span></div>
+        </div>
+      </div>
+    </section>
+
+    <section id="visit" class="section section-alt">
+      <div class="container visit-grid">
+        <div>
+          <span class="mono">АДРЕС И ТЕЛЕФОНЫ</span>
+          <h2>Офис и карта проезда</h2>
+          <dl class="dl">
+            <div><dt>Адрес</dt><dd>г. Волгодонск, просп. Мира, д. 2А, 1 этаж</dd></div>
+            <div><dt>Телефоны</dt><dd><a href="tel:+79198999296">+7 (919) 899-92-96</a><br><a href="tel:+79188944631">+7 (918) 894-46-31</a></dd></div>
+            <div><dt>Отзывы</dt><dd>Рейтинг 4.6 на Яндекс Картах</dd></div>
+          </dl>
+          <div class="map-box">
+            <div class="map-skel" id="d-map-skel">Загрузка карты Волгодонск, просп. Мира, 2А...</div>
+            <iframe
+              title="Карта СК Держава Волгодонск"
+              src="https://yandex.ru/map-widget/v1/?text=%D0%92%D0%BE%D0%BB%D0%B3%D0%BE%D0%B4%D0%BE%D0%BD%D1%81%D0%BA%2C%20%D0%BF%D1%80%D0%BE%D1%81%D0%BF%D0%B5%D0%BA%D1%82%20%D0%9C%D0%B8%D1%80%D0%B0%2C%202%D0%90&z=16"
+              loading="lazy"
+              onload="document.getElementById('d-map-skel').style.display='none';">
+            </iframe>
+          </div>
+        </div>
+
+        <div class="form-card">
+          <span class="mono">ВЫЗОВ ЗАМЕРЩИКА</span>
+          <h3>Оставить заявку</h3>
+          <form id="d-form" novalidate>
+            <label class="lbl" for="d-name">Ваше имя</label>
+            <input id="d-name" class="inp" type="text" placeholder="Например, Алексей" required>
+
+            <label class="lbl" for="d-phone">Телефон</label>
+            <input id="d-phone" class="inp" type="tel" placeholder="+7 (919) 000-00-00" required>
+
+            <label class="lbl" for="d-task">Параметры замера</label>
+            <textarea id="d-task" class="inp" rows="3" required></textarea>
+
+            <div class="chk">
+              <input type="checkbox" id="d-agree" checked required>
+              <label for="d-agree">Согласен с <button type="button" class="link-btn" data-modal="privacy-modal">политикой данных</button> и <button type="button" class="link-btn" data-modal="offer-modal">условиями замера</button>.</label>
+            </div>
+            <button type="submit" class="btn-copper full">Сформировать заявку</button>
+          </form>
+
+          <div id="d-res" class="res" hidden>
+            <pre id="d-pre"></pre>
+            <div class="btns">
+              <a href="tel:+79198999296" class="btn-copper">Позвонить мастеру</a>
+              <button type="button" id="d-copy" class="btn-outline">Скопировать текст</button>
+            </div>
+            <p id="d-status" class="status" aria-live="polite"></p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container foot-row">
+      <div>
+        <strong>СК ДЕРЖАВА</strong>
+        <p>г. Волгодонск, просп. Мира, д. 2А · +7 (919) 899-92-96</p>
+      </div>
+      <div class="foot-links">
+        <button type="button" class="link-btn" data-modal="privacy-modal">Политика данных</button>
+        <button type="button" class="link-btn" data-modal="offer-modal">Публичная оферта</button>
+      </div>
+    </div>
+  </footer>
+
+  <div id="privacy-modal" class="modal" role="dialog" aria-modal="true" hidden>
+    <div class="modal-card">
+      <div class="modal-head"><h3>Политика обработки персональных данных</h3><button type="button" class="modal-x" data-close>&times;</button></div>
+      <p>Оператор: «СК Держава» (г. Волгодонск, просп. Мира, д. 2А, тел. +7 (919) 899-92-96).</p>
+      <p>Данные (имя, телефон, параметры замера) используются исключительно для согласования выезда замерщика и расчёта сметы.</p>
+    </div>
+  </div>
+
+  <div id="offer-modal" class="modal" role="dialog" aria-modal="true" hidden>
+    <div class="modal-card">
+      <div class="modal-head"><h3>Условия замера и публичная оферта</h3><button type="button" class="modal-x" data-close>&times;</button></div>
+      <p>Точная стоимость полотна, комплектующих и монтажа фиксируется после проведения замера помещения.</p>
+    </div>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
